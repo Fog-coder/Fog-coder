@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td><b><a href="https://github.com/Fog-coder/bicicampus-hackathon">BiciCampus</a></b></td>
-    <td>NTT DATA × UPV Agentic Engineering Hackathon, Dec 2026 · a six-agent Claude Code pipeline that turned epics into specs, tests, code and reviewed PRs</td>
+    <td>🥈 2nd place · NTT DATA × UPV Agentic Engineering Hackathon, Dec 2026 · a six-agent Claude Code pipeline that turned epics into specs, tests, code and reviewed PRs</td>
   </tr>
 </table>
 
