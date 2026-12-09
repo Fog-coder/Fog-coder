@@ -16,7 +16,7 @@ ROWS = [
     ("Study", "CS @ University of Milan · now @ UPV, Valencia"),
     ("Stack", "TypeScript · JavaScript · Python · Go · CSS"),
     ("Focus", "AI agents, bots, data monitoring"),
-    ("Highlights", "arb_bot · always-on arbitrage on prediction markets"),
+    ("Highlights", "PolyArb · always-on arbitrage on prediction markets"),
     ("OSS", "freellmapi (48k stars) · Codex /v1/responses support (#96)"),
     (None, ""),
 ]

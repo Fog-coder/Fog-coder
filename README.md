@@ -28,6 +28,14 @@
     <td><b>Rubly</b></td>
     <td>always-on AI agent that runs marketing for small and medium businesses · <i>building now</i></td>
   </tr>
+  <tr>
+    <td><b><a href="https://github.com/Fog-coder/polyarb">PolyArb</a></b></td>
+    <td>always-on arbitrage bot for Polymarket · Python, FastAPI, Telegram alerts, live dashboard</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Fog-coder/bicicampus-hackathon">BiciCampus</a></b></td>
+    <td>NTT DATA × UPV Agentic Engineering Hackathon, Dec 2026 · a six-agent Claude Code pipeline that turned epics into specs, tests, code and reviewed PRs</td>
+  </tr>
 </table>
 
 <br>
@@ -35,6 +43,7 @@
 <h3><code>fog@github ~ $ ./contact.sh</code></h3>
 
 <a href="https://x.com/fogcoder"><img src="https://img.shields.io/badge/X-@fogcoder-0d1117?style=flat-square&logo=x&logoColor=white&labelColor=0d1117" alt="X @fogcoder" /></a>
+<a href="https://www.linkedin.com/in/andreavronchini/"><img src="https://img.shields.io/badge/LinkedIn-andreavronchini-0d1117?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn andreavronchini" /></a>
 
 <br><br>
 
