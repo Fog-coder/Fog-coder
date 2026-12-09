@@ -47,6 +47,6 @@
 
 <br><br>
 
-<sub>Art regenerates daily via GitHub Actions · no tokens, no JS — animation lives inside the SVGs.</sub>
+<sub>Art regenerates weekly via GitHub Actions · no tokens, no JS — animation lives inside the SVGs.</sub>
 
 </div>
