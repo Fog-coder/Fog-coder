@@ -33,6 +33,10 @@
     <td>always-on arbitrage bot for Polymarket · Python, FastAPI, Telegram alerts, live dashboard</td>
   </tr>
   <tr>
+    <td><b><a href="https://github.com/Fog-coder/recast">Recast</a></b></td>
+    <td>open-source video subject replacement · depth + SAM 3 or face mesh guidance, Seedance via Higgsfield or any provider · Python, FastAPI</td>
+  </tr>
+  <tr>
     <td><b><a href="https://github.com/Fog-coder/bicicampus-hackathon">BiciCampus</a></b></td>
     <td>🥈 2nd place · NTT DATA × UPV Agentic Engineering Hackathon, Dec 2026 · a six-agent Claude Code pipeline that turned epics into specs, tests, code and reviewed PRs</td>
   </tr>
